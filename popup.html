@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 320px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 16px; background: #f9fafb; }
+    h2 { margin-top: 0; font-size: 16px; color: #111827; }
+    .card { background: white; padding: 12px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 12px; }
+    .tab-info { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .tab-icon { width: 16px; height: 16px; }
+    .tab-title { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px; }
+    
+    label { display: block; font-size: 12px; color: #4b5563; margin-bottom: 4px; }
+    input[type="datetime-local"] { width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+    
+    button { width: 100%; background-color: #2563eb; color: white; border: none; padding: 10px; border-radius: 6px; font-weight: 500; cursor: pointer; margin-top: 12px; }
+    button:hover { background-color: #1d4ed8; }
+    
+    .quick-actions { display: flex; gap: 8px; margin-bottom: 12px; }
+    .quick-btn { background: #e5e7eb; color: #374151; font-size: 12px; padding: 6px; margin: 0; }
+    .quick-btn:hover { background: #d1d5db; }
+
+    #status { margin-top: 8px; font-size: 12px; color: #059669; display: none; text-align: center; }
+  </style>
+</head>
+<body>
+  <h2>Snooze this Tab</h2>
+  
+  <div class="card">
+    <div class="tab-info">
+      <img id="tabIcon" class="tab-icon" src="" />
+      <span id="tabTitle" class="tab-title">Loading...</span>
+    </div>
+
+    <div class="quick-actions">
+      <button class="quick-btn" id="btn1h">+1 Hour</button>
+      <button class="quick-btn" id="btnTmrw">Tomorrow 9am</button>
+    </div>
+
+    <label>Or pick a date:</label>
+    <input type="datetime-local" id="datePicker">
+    
+    <button id="snoozeBtn">Snooze Tab</button>
+    <div id="status">Snoozed! Closing tab...</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
